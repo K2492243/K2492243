@@ -1,0 +1,65 @@
+📊 Admin Dashboard
+📈 Dashboard
+📊 Analytics
+👥 Users
+💰 Sales
+⚙️ Settings
+
+
+Dashboard Overview
+
+Admin User
+Administrator
+ Logout
+
+
+
+Total Users
+1,248
+↑ 12% from last month
+
+Total Sales
+$24,580
+↑ 8% from last month
+
+Active Sessions
+342
+↓ 3% from yesterday
+
+Growth Rate
+18.5%
+↑ 2.4% from last quarter
+
+
+Sales Overview
+
+User Distribution
+
+Recent Activity
+👤
+John Doe registered a new account
+10 minutes ago
+💰
+New sale recorded: $450
+45 minutes ago
+⚙️
+System backup completed successfully
+2 hours ago
+👤
+Sarah Wilson updated profile information
+5 hours ago
+
+
+Advanced Analytics
+
+
+User Management
+User management functionality would be implemented here with a complete CRUD interface.
+
+
+Sales Data
+Sales data visualization and management would be implemented here.
+
+
+System Settings
+System configuration and settings would be managed here.
